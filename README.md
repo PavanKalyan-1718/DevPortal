@@ -1,8 +1,10 @@
 # DevPortal
 
+[![CI](https://github.com/PavanKalyan-1718/DevPortal/actions/workflows/test.yml/badge.svg)](https://github.com/PavanKalyan-1718/DevPortal/actions)
+
 Generate a consistent, testable service skeleton without overwriting existing work.
 
-**Status: tested local core, not the complete production system described in the brief.**
+**Status: working local implementation. See limitations below.**
 
 ![Implemented architecture](architecture.svg)
 
@@ -22,7 +24,7 @@ Run `python3 demo.py` for a reproducible local report. The demo performs real lo
 
 Validated slug → Template generator → Service files → Generated tests → Deployment manifest.
 
-The small local core isolates correctness invariants before introducing network services. Tests run without cloud accounts or credentials. All sample inputs are synthetic; employer/client code and data are excluded. This repository is an independent portfolio project, not evidence of past employer deployment.
+The small local core isolates correctness invariants before introducing network services. Tests run without cloud accounts or credentials. All sample inputs are synthetic; employer/client code and data are excluded. This repository contains project code, not employer implementation details.
 
 ## Scope still to build
 
