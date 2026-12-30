@@ -14,6 +14,8 @@ python3 -m unittest discover -s tests -v
 
 ## Verified evidence
 
+Run `python3 demo.py` for a reproducible local report. The demo performs real local operations, not cloud deployment or production benchmarking.
+
 2 scaffolder tests passed, including execution of the generated service smoke test. No deployment timing measured.
 
 ## Architecture and decisions
